@@ -29,7 +29,7 @@ function MnemonicCard({ m, i }: { m: (typeof MNEMONICS)[number]; i: number }) {
         type="button"
         onClick={() => setOpen((o) => !o)}
         aria-expanded={open}
-        className={cn("glass group h-full w-full rounded-3xl p-5 text-left transition-all duration-300 hover:-translate-y-0.5 hover:border-violet-500/40", open && "glow-border")}
+        className={cn("glass group h-full w-full rounded-3xl p-5 text-left transition-all duration-300 hover:-translate-y-0.5 hover:border-brand/40", open && "glow-border")}
       >
         <span className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-wider text-muted-foreground">
           <DomainDot color={d.color} /> D{d.id} · {m.title}
@@ -49,13 +49,13 @@ function MnemonicCard({ m, i }: { m: (typeof MNEMONICS)[number]; i: number }) {
                     transition={{ delay: k * 0.05 }}
                     className="flex gap-2"
                   >
-                    <span className="font-mono text-xs text-violet-500 dark:text-violet-300">{String(k + 1).padStart(2, "0")}</span>
+                    <span className="font-mono text-xs text-brand">{String(k + 1).padStart(2, "0")}</span>
                     {e}
                   </motion.li>
                 ))}
               </ol>
-              <p className="mt-4 flex gap-2 rounded-2xl bg-cyan-500/10 px-3 py-2 text-xs">
-                <Sparkles className="mt-0.5 h-3.5 w-3.5 shrink-0 text-cyan-500" aria-hidden />
+              <p className="mt-4 flex gap-2 rounded-2xl bg-brand/10 px-3 py-2 text-xs">
+                <Sparkles className="mt-0.5 h-3.5 w-3.5 shrink-0 text-brand" aria-hidden />
                 {m.why}
               </p>
             </motion.div>

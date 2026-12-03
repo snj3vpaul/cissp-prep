@@ -61,7 +61,7 @@ export function ProgressView() {
           <p className="font-mono text-xs uppercase tracking-widest text-muted-foreground">Level {lvl.level}</p>
           <p className="mt-1 font-display text-3xl font-bold">{lvl.rank}</p>
           <div className="mt-4 h-2.5 overflow-hidden rounded-full bg-muted" role="progressbar" aria-valuenow={lvl.pct} aria-valuemin={0} aria-valuemax={100} aria-label="Progress to next level">
-            <motion.div className="h-full rounded-full bg-gradient-to-r from-violet-500 to-cyan-400" initial={reduce ? false : { width: 0 }} animate={{ width: `${lvl.pct}%` }} transition={{ type: "spring", stiffness: 60, damping: 15 }} />
+            <motion.div className="h-full rounded-full bg-brand" initial={reduce ? false : { width: 0 }} animate={{ width: `${lvl.pct}%` }} transition={{ type: "spring", stiffness: 60, damping: 15 }} />
           </div>
           <p className="mt-2 text-xs text-muted-foreground">
             {lvl.into} / {lvl.need} XP to level {lvl.level + 1} · {state.xp.toLocaleString()} total
@@ -167,7 +167,7 @@ export function ProgressView() {
                 initial={reduce ? false : { opacity: 0, scale: 0.9 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ delay: i * 0.03 }}
-                className={cn("relative rounded-2xl border p-4", at ? "border-amber-400/40 bg-gradient-to-br from-amber-400/15 to-violet-500/10" : "border-border bg-muted/30")}
+                className={cn("relative rounded-2xl border p-4", at ? "border-amber-400/40 bg-amber-400/10" : "border-border bg-muted/30")}
               >
                 <span className={cn("text-3xl", !at && "opacity-30 grayscale")} aria-hidden>
                   {b.emoji}

@@ -80,7 +80,7 @@ export function FlowerChart({ rows, active, onActive }: { rows: Row[]; active: D
       {ring}
 
       {/* petals */}
-      <g style={{ transform: `scale(${grown ? 1 : 0.2})`, transition: "transform 0.9s cubic-bezier(.2,1.2,.3,1)" }}>
+      <g style={{ transform: `scale(${grown ? 1 : 0.2})`, transition: "transform 0.9s cubic-bezier(.22,1,.36,1)" }}>
         {rows.map((r, i) => {
           const dim = active !== null && active !== r.domain.id;
           return (

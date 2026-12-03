@@ -56,7 +56,7 @@ export function FlipCard({ card, flipped, onFlip, onSwipe }: Props) {
         className="relative h-full w-full cursor-pointer text-left [transform-style:preserve-3d]"
       >
         {/* front */}
-        <div className={cn(face, "glow-border border-violet-500/30 bg-gradient-to-br from-violet-600/25 via-card to-indigo-900/30 shadow-2xl shadow-violet-950/30")}>
+        <div className={cn(face, "glow-border border-brand/30 bg-card shadow-2xl shadow-black/25")}>
           <span className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-widest text-muted-foreground">
             <DomainDot color={d.color} /> Domain {d.id} · {d.short}
           </span>
@@ -67,12 +67,12 @@ export function FlipCard({ card, flipped, onFlip, onSwipe }: Props) {
         </div>
 
         {/* back */}
-        <div className={cn(face, "border-cyan-400/30 bg-gradient-to-br from-cyan-500/20 via-card to-sky-900/30 shadow-2xl shadow-cyan-950/30 [transform:rotateY(180deg)]")}>
+        <div className={cn(face, "border-border bg-muted shadow-2xl shadow-black/25 [transform:rotateY(180deg)]")}>
           <span className="font-mono text-[11px] uppercase tracking-widest text-muted-foreground">{card.front.length > 60 ? "Answer" : card.front}</span>
           <div className="flex flex-1 flex-col justify-center gap-4 overflow-auto py-4">
             <p className={cn("whitespace-pre-line leading-relaxed", card.back.length > 300 ? "text-sm" : "text-base sm:text-lg")}>{card.back}</p>
             {card.mnemonic && (
-              <p className="rounded-2xl border-l-2 border-violet-400 bg-violet-500/10 px-4 py-2.5 text-sm">
+              <p className="rounded-2xl border border-brand/30 bg-brand/10 px-4 py-2.5 text-sm">
                 <span className="font-semibold">🧠 Hook: </span>
                 {card.mnemonic}
               </p>

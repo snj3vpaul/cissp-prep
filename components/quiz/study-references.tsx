@@ -36,7 +36,7 @@ export function StudyReferences({ refs, className }: { refs: Reference[]; classN
           const Icon = ICON[r.kind];
           const body = (
             <>
-              <Icon className="mt-0.5 h-4 w-4 shrink-0 text-violet-500 dark:text-violet-300" aria-hidden />
+              <Icon className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden />
               <span className="min-w-0 flex-1">
                 <span className="block text-sm font-medium leading-snug">{r.title}</span>
                 <span className="block text-xs text-muted-foreground">{r.publisher}</span>

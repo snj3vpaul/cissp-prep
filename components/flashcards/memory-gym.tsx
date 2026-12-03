@@ -250,7 +250,7 @@ function Gym() {
         </span>
       </div>
       <div className="mt-2 h-1 overflow-hidden rounded-full bg-muted">
-        <motion.div className="h-full bg-gradient-to-r from-violet-500 to-cyan-400" animate={{ width: `${queue.length ? (pos / queue.length) * 100 : 0}%` }} />
+        <motion.div className="h-full bg-brand" animate={{ width: `${queue.length ? (pos / queue.length) * 100 : 0}%` }} />
       </div>
 
       {/* Stage */}
