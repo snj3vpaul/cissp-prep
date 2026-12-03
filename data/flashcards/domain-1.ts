@@ -5,7 +5,7 @@ const rows: CRow[] = [
   ["CIA triad", "Confidentiality (prevent unauthorized disclosure), Integrity (prevent unauthorized modification), Availability (timely, reliable access).", "Opposite = DAD: Disclosure, Alteration, Destruction"],
   ["Authenticity", "Assurance that data or a party is genuine and from the claimed source."],
   ["Non-repudiation", "Assurance that a party cannot deny having performed an action — achieved with digital signatures plus logging.", "Signature + timestamp = can't say 'wasn't me'"],
-  ["ISC2 Code of Ethics — 4 canons (in order)", "1) Protect society, common good, public trust, infrastructure. 2) Act honorably, honestly, justly, responsibly, legally. 3) Provide diligent, competent service to principals. 4) Advance and protect the profession.", "SHiP-P: Society, Honor, Principals, Profession"],
+  ["ISC2 Code of Ethics — 4 canons", "1) Protect society, common good, public trust, infrastructure. 2) Act honorably, honestly, justly, responsibly, legally. 3) Provide diligent, competent service to principals. 4) Advance and protect the profession. Weighted equally: apply the canon the scenario calls for.", "SHiP-P: Society, Honor, Principals, Profession"],
   ["Due care", "Doing what a reasonable person would do to protect assets — acting on knowledge (implementing controls).", "Care = Do (the action)"],
   ["Due diligence", "Investigating and understanding risks before and while acting — research, assessment, verification.", "Diligence = Discover (the homework)"],
   ["Governance", "Board/executive oversight that sets direction, ensures objectives are met and risk is managed."],

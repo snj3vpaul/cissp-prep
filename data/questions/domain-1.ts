@@ -2,10 +2,10 @@
 import { buildQuestions, type QRow } from "./_build";
 
 const rows: QRow[] = [
-  ["1.1", "easy", "A security consultant discovers that a client's former employee is now working for a competitor and selling the client's customer list. Under the ISC2 Code of Ethics, which canon should guide the consultant's FIRST consideration?",
+  ["1.1", "easy", "A security consultant discovers that a client's former employee is selling the client's customer records, including personal and payment data, on a criminal forum, putting thousands of people at risk of fraud. Which ISC2 canon MOST directly applies to the consultant's concern for those customers?",
     ["Act honorably, honestly, justly, responsibly, and legally", "Protect society, the common good, necessary public trust and confidence, and the infrastructure", "Provide diligent and competent service to principals", "Advance and protect the profession"], 1,
-    "B is correct: the canons are applied in order of precedence, and protecting society and the public trust comes first. A is the second canon — important, but subordinate to the first. C is the third canon (duty to principals) and only applies after society and legality are satisfied. D is the fourth and lowest-priority canon.",
-    "When canons conflict, apply them in order: society → honor/law → principals → profession."],
+    "B is correct: the harm described falls on the public, the customers whose data is being sold, so the canon about protecting society and public trust is the one the scenario calls for. The canons are weighted equally; you choose the one that fits the situation. A is wrong because the consultant is not the one acting dishonestly or illegally here. C is wrong because duty to principals is about serving the client, while the question asks about the customers. D is wrong because nothing here concerns the reputation or growth of the profession.",
+    "Know the four canons by name. Pick the one the scenario is about. They are weighted equally."],
   ["1.2", "easy", "Which security principle is MOST directly violated when an attacker modifies payroll records in transit without being detected?",
     ["Confidentiality", "Availability", "Integrity", "Non-repudiation"], 2,
     "C is correct: unauthorized, undetected modification is a loss of integrity. A is wrong because nothing was disclosed to an unauthorized party. B is wrong because the records remained accessible. D is wrong because non-repudiation concerns proving who performed an action, not whether data was altered."],
