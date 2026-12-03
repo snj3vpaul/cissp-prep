@@ -25,9 +25,9 @@ export function QuizHome() {
         {[...MODES, TRACK.exam.cat
           ? { href: "/exam", icon: Swords, title: "CAT exam simulation", body: "100–150 adaptive items, 3 hours, strictly in order, no going back.", meta: "3 h · adaptive" }
           : { href: "/exam", icon: Swords, title: TRACK.exam.title ?? "Exam simulation", body: `${TRACK.exam.items} questions across all ${DOMAINS.length} ${TRACK.unit.toLowerCase()}s, ${TRACK.exam.minutes} minutes, ${TRACK.exam.passPct}% to pass.`, meta: `${TRACK.exam.minutes >= 60 ? `${TRACK.exam.minutes / 60} h` : `${TRACK.exam.minutes} min`} · ${TRACK.exam.openBook ? "open book" : "closed book"}` }].map((m) => (
-          <Link key={m.href} href={m.href} className="glass group relative flex flex-col rounded-3xl p-6 transition-all duration-300 hover:-translate-y-1 hover:border-violet-500/50">
-            <span className="grid h-11 w-11 place-items-center rounded-2xl bg-gradient-to-br from-violet-500/25 to-cyan-400/20">
-              <m.icon className="h-5 w-5 text-violet-500 dark:text-violet-300" aria-hidden />
+          <Link key={m.href} href={m.href} className="glass group relative flex flex-col rounded-3xl p-6 transition-all duration-300 hover:-translate-y-1 hover:border-brand/50">
+            <span className="grid h-11 w-11 place-items-center rounded-2xl bg-brand/15">
+              <m.icon className="h-5 w-5 text-brand" aria-hidden />
             </span>
             <h2 className="mt-4 text-lg font-semibold">{m.title}</h2>
             <p className="mt-1 flex-1 text-sm text-muted-foreground">{m.body}</p>

@@ -21,7 +21,7 @@ const KIND_LABEL: Record<RefKind, string> = {
 };
 
 const TAG_STYLE: Record<string, string> = {
-  Official: "bg-violet-500/15 text-violet-700 dark:text-violet-300",
+  Official: "bg-brand/15 text-brand",
   Practice: "bg-emerald-500/15 text-emerald-700 dark:text-emerald-300",
   Mindmaps: "bg-cyan-500/15 text-cyan-700 dark:text-cyan-300",
   App: "bg-amber-500/15 text-amber-700 dark:text-amber-300",
@@ -52,7 +52,7 @@ export function ResourcesView() {
               href={r.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="glass group flex h-full flex-col rounded-3xl p-6 transition-all duration-300 hover:-translate-y-1 hover:border-violet-500/40"
+              className="glass group flex h-full flex-col rounded-3xl p-6 transition-all duration-300 hover:-translate-y-1 hover:border-brand/40"
             >
               <span className="flex items-center justify-between">
                 <span className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${TAG_STYLE[r.tag]}`}>{r.tag}</span>

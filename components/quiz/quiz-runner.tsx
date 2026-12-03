@@ -280,7 +280,7 @@ export function QuizRunner({ mode, title, domain, questions, exam = false, examI
           </div>
         </div>
         <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-muted" role="progressbar" aria-valuenow={results.length} aria-valuemin={0} aria-valuemax={total} aria-label="Quiz progress">
-          <motion.div className="h-full rounded-full bg-gradient-to-r from-violet-500 to-cyan-400" animate={{ width: `${progress}%` }} transition={{ type: "spring", stiffness: 80, damping: 20 }} />
+          <motion.div className="h-full rounded-full bg-brand" animate={{ width: `${progress}%` }} transition={{ type: "spring", stiffness: 80, damping: 20 }} />
         </div>
       </div>
 
@@ -323,7 +323,7 @@ export function QuizRunner({ mode, title, domain, questions, exam = false, examI
                   className={cn(
                     "group flex min-h-[56px] w-full items-start gap-3 rounded-2xl border px-4 py-3.5 text-left text-[15px] transition-all duration-200",
                     state === "idle" && "border-border bg-card/50 hover:border-foreground/25 hover:bg-accent/40",
-                    state === "selected" && "border-violet-500/70 bg-violet-500/10 shadow-[0_0_0_1px_rgba(139,92,246,0.4)]",
+                    state === "selected" && "border-brand/70 bg-brand/10 shadow-[0_0_0_1px_hsl(var(--brand)/0.4)]",
                     state === "correct" && "border-emerald-500/60 bg-emerald-500/10",
                     state === "wrong" && "border-red-500/60 bg-red-500/10",
                     submitted && state === "idle" && "opacity-60"
@@ -332,7 +332,7 @@ export function QuizRunner({ mode, title, domain, questions, exam = false, examI
                   <kbd
                     className={cn(
                       "mt-0.5 grid h-7 w-7 shrink-0 place-items-center rounded-lg border font-mono text-xs",
-                      state === "selected" ? "border-violet-500 bg-violet-500 text-white" : "border-border"
+                      state === "selected" ? "border-brand bg-brand text-brand-foreground" : "border-border"
                     )}
                     aria-hidden
                   >
@@ -375,7 +375,7 @@ export function QuizRunner({ mode, title, domain, questions, exam = false, examI
                 initial={{ opacity: 0, height: 0 }}
                 animate={{ opacity: 1, height: "auto" }}
                 exit={{ opacity: 0, height: 0 }}
-                className="mt-4 overflow-hidden rounded-2xl border-l-2 border-cyan-400 bg-cyan-400/5 px-4 py-3 text-sm"
+                className="mt-4 overflow-hidden rounded-2xl border border-border bg-muted/40 px-4 py-3 text-sm"
               >
                 <span className="font-semibold">Think like a manager: </span>
                 {q.mindsetHint}
@@ -398,7 +398,7 @@ export function QuizRunner({ mode, title, domain, questions, exam = false, examI
                 </p>
                 <Rationale text={q.rationale} answerIndex={q.answerIndex} className="mt-4" />
                 {q.mindsetHint && (
-                  <p className="mt-4 rounded-xl border-l-2 border-cyan-400 bg-cyan-400/5 px-3 py-2 text-sm">
+                  <p className="mt-4 rounded-xl border border-border bg-muted/40 px-3 py-2 text-sm">
                     <span className="font-semibold">Mindset: </span>
                     {q.mindsetHint}
                   </p>

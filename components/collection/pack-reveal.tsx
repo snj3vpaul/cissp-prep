@@ -352,7 +352,7 @@ export function PackReveal({
             style={{
               transform: `rotateX(var(--rx,0deg)) rotateY(calc(var(--ry,0deg) + ${isOpen ? 180 : 0}deg)) scale(${1 + progress * 0.05})`,
               filter: charging ? `drop-shadow(0 0 ${8 + progress * 40}px ${cw.accent === "#1b1b22" ? cw.body : cw.accent})` : undefined,
-              transitionTimingFunction: "cubic-bezier(.2,1.25,.35,1)",
+              transitionTimingFunction: "cubic-bezier(.22,1,.36,1)",
             }}
           >
             <CardBack accent={cw.accent === "#1b1b22" ? cw.body : cw.accent} rarity={rarity} domain={domain} />
