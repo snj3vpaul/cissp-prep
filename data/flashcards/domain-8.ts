@@ -62,6 +62,10 @@ const rows: CRow[] = [
   ["Mobile code", "Code downloaded and executed client-side (JavaScript, applets) — sandbox and sign."],
   ["Configuration management in dev", "Versioning, baselines, controlled releases — ensures integrity of builds."],
   ["Think like a manager — software", "Build security in early, make the secure path easy for developers, prioritize by risk, and demand assurance from suppliers."],
+  /* 2026.12 risk-manager cards (Dion Training CISSP course notes) */
+  ["Exposed secret = compromised", "A key or credential pushed to a public repo must be revoked or rotated at once, then check for misuse and purge it from history."],
+  ["DevOps separation of duties", "Close pipeline roles make SoD hard. Enforce peer review and approval gates so no single person can take a change to production alone."],
+  ["Assurance proportional to risk", "Choose verification levels (e.g. OWASP ASVS 1–3) and testing depth from a risk analysis and data sensitivity, decided early in the SDLC."],
 ];
 
 export default buildCards(8, rows);

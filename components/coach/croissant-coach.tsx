@@ -14,7 +14,7 @@ const INTERVAL_MS = 120_000;
 /** Pages where you're studying, so the coach may speak up on its own. */
 const STUDY = ["/", "/quiz", "/flashcards", "/mnemonics", "/mastery", "/outline", "/exam", "/progress"];
 
-type Bubble = { title: string; text: string; page: number; kind: "tip" | "qualifier" };
+type Bubble = { title: string; text: string; page: number; kind: "tip" | "qualifier"; source?: string };
 
 /** Original croissant drawing: five laminated lobes, golden bake, little face. */
 export function CroissantArt({ size = 64, blink = false }: { size?: number; blink?: boolean }) {
@@ -132,7 +132,7 @@ export function CroissantCoach() {
   const showTip = useCallback(
     (auto = false) => {
       const t = nextTip();
-      setBubble({ title: KIND_LABEL[t.kind], text: t.text, page: t.page, kind: "tip" }, auto);
+      setBubble({ title: KIND_LABEL[t.kind], text: t.text, page: t.page, kind: "tip", source: t.source }, auto);
     },
     [nextTip, setBubble]
   );
@@ -216,7 +216,7 @@ export function CroissantCoach() {
             <p className="text-[11px] font-semibold uppercase tracking-wider text-amber-600 dark:text-amber-400">{bubble.title}</p>
             <p className="mt-1 leading-snug">{bubble.text}</p>
             <p className="mt-2 text-[10px] text-muted-foreground">
-              {STRATEGY_SOURCE}, p. {bubble.page}
+              {bubble.source ?? STRATEGY_SOURCE}, p. {bubble.page}
             </p>
             <div className="mt-2.5 flex gap-2">
               <button type="button" onClick={() => showTip()} className="rounded-full bg-amber-500/15 px-2.5 py-1 text-xs font-semibold text-amber-700 hover:bg-amber-500/25 dark:text-amber-300">

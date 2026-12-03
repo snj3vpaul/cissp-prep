@@ -8,7 +8,7 @@ import c6 from "./domain-6";
 import c7 from "./domain-7";
 import c8 from "./domain-8";
 
-export const FLASHCARD_DECK_VERSION = "2026.11.1";
+export const FLASHCARD_DECK_VERSION = "2026.12.1";
 import { byTrack } from "@/lib/track";
 import { CTFL_FLASHCARDS, PTMC_FLASHCARDS } from "@/data/istqb";
 import { CCSK_FLASHCARDS } from "@/data/ccsk/flashcards";

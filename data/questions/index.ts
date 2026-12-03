@@ -10,7 +10,7 @@ import d7 from "./domain-7";
 import d8 from "./domain-8";
 
 /** Bump when you add or change questions. Shown in Settings. */
-export const QUESTION_BANK_VERSION = "2026.11.2";
+export const QUESTION_BANK_VERSION = "2026.12.1";
 
 import { byTrack } from "@/lib/track";
 import { CTFL_QUESTIONS_BY_DOMAIN, PTMC_QUESTIONS_BY_DOMAIN } from "@/data/istqb";

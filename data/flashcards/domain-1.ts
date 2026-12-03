@@ -62,6 +62,11 @@ const rows: CRow[] = [
   ["Awareness vs training vs education", "Awareness = recognition (all staff). Training = skills (role). Education = deep understanding/why (career)."],
   ["Security champion", "Staff member in a business/dev team who promotes security practices and liaises with the security team."],
   ["Think like a manager", "Choose answers that align with business goals, involve owners, follow policy/process, protect people first, and manage risk rather than leaping to technical fixes.", "Life > Law > Business > Tech"],
+  /* 2026.12 risk-manager cards (Dion Training CISSP course notes) */
+  ["Risk manager mindset (exam filter)", "Pick the answer that reduces the most risk to the organization, follows policy and process, and leaves the decision with the accountable owner. Answer from ISC2's risk view, not your day job.", "We use tech to manage risk, not the other way round"],
+  ["Control cost rule", "A safeguard should not cost more than the asset or the loss it prevents. Value = ALE before − ALE after − annual cost. Negative value → cheaper control, transfer or accept."],
+  ["Planning horizons", "Strategic ≈ 3–5 years (goals, direction). Tactical ≈ 1 year (projects, mid-term). Operational ≈ 1–3 months (day-to-day).", "Strategy is long, tactics mid, operations now"],
+  ["Who gets which report", "Detailed assessment and risk reports go to the security manager. Executives get an executive summary that turns findings into business risk and decisions."],
 ];
 
 export default buildCards(1, rows);
