@@ -62,6 +62,10 @@ const rows: CRow[] = [
   ["CPTED", "Natural access control, natural surveillance, territorial reinforcement."],
   ["Fire classes (US)", "A: common combustibles (water/foam). B: liquids (CO2/foam). C: electrical (CO2/clean agent). D: metals (dry powder). K: kitchen oils.", "A=Ash, B=Boil, C=Current, D=Dynamite metals, K=Kitchen"],
   ["Data center environment", "Temp ~18–27°C (64–81°F), humidity ~40–60%; positive pressure; hot/cold aisles; interior location; redundant power."],
+  /* 2026.12 risk-manager cards (Dion Training CISSP course notes) */
+  ["Security from initiation", "Security requirements start in the initiation phase and apply at every lifecycle phase; bolting them on later costs more and works worse."],
+  ["Authorization to operate (ATO)", "Granted by a senior authorizing official after verification and validation; by granting it, the official accepts the residual risk for the organization."],
+  ["Crypto ≠ availability", "Cryptography gives confidentiality and integrity (plus authenticity and non-repudiation with signatures). It does not provide availability."],
 ];
 
 export default buildCards(3, rows);

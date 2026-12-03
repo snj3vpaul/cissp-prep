@@ -62,6 +62,10 @@ const rows: CRow[] = [
   ["Account lockout vs throttling", "Lockout stops brute force but enables DoS; throttling/backoff slows attackers with less user impact."],
   ["Accountability prerequisites", "Unique identification, strong authentication, and tamper-resistant audit logs."],
   ["Think like a manager — IAM", "Owners approve access, least privilege by default, review regularly, revoke promptly, and preserve accountability."],
+  /* 2026.12 risk-manager cards (Dion Training CISSP course notes) */
+  ["Revoke = disable, not delete", "Disable departed users' accounts immediately and keep them for the period policy sets (investigations, decryption, reactivation) before deleting."],
+  ["Review frequency", "How often access is reviewed comes from policy, driven by risk and applicable laws or regulations, not by tool defaults or habit."],
+  ["Need to know vs least privilege (IAM)", "Need to know limits which data someone can see. Least privilege limits which actions or functions they can perform."],
 ];
 
 export default buildCards(5, rows);

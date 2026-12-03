@@ -62,6 +62,10 @@ const rows: CRow[] = [
   ["Personnel safety", "Life safety first: travel security, duress codes, emergency management, evacuation drills."],
   ["Duress code", "Covert signal that a person is being coerced."],
   ["Think like a manager — operations", "Preserve life, contain incidents, preserve evidence, follow the plan, involve legal and leadership."],
+  /* 2026.12 risk-manager cards (Dion Training CISSP course notes) */
+  ["Human life first", "In any scenario with people at risk, the first priority is their safety: evacuate, use duress procedures, then think about assets and recovery.", "People > Data > Systems"],
+  ["Report after containment", "Definitive reports follow containment and analysis; leadership gets timely factual status meanwhile, and legal handles notification deadlines."],
+  ["Restoration order", "Returning to the primary site: move the least critical functions first to prove the site, critical ones last."],
 ];
 
 export default buildCards(7, rows);

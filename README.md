@@ -27,7 +27,7 @@ A free, local-first CISSP exam-prep web app. It has original practice questions 
 
 A standalone, phone-first trainer served at `/pocket`. You don't need to log in or build anything: just open it on your phone and add it to your Home Screen.
 
-- **160 original questions** (20 per domain) across 4 tiers: 🌱 Recruit, 🔎 Analyst, 🧭 Manager, 👑 CISO. Auto mode promotes you after 4 of 5 correct and eases you down when you're struggling.
+- **176 original questions** (22 per domain, including a 16-question "risk manager, not a tech" set) across 4 tiers: 🌱 Recruit, 🔎 Analyst, 🧭 Manager, 👑 CISO. Auto mode promotes you after 4 of 5 correct and eases you down when you're struggling.
 - **Habit loop:** a small daily goal (5 by default), streaks with freezes, combos and critical-hit XP, a daily Boss question at 3× XP, and a confidence tap (Sure / Think so / Guess) that flags blind spots.
 - **Spaced review** (Leitner boxes) brings misses and lucky guesses back.
 - Progress is stored in `localStorage`. When the page is opened as a Claude artifact, progress also syncs to your Claude account and **Endless mode** generates fresh AI questions.
@@ -37,6 +37,15 @@ Edit `pocket/app.html` (UI) or `pocket/qbank.js` (questions, correct answer list
 ```bash
 npm run build:pocket   # writes public/pocket/index.html
 ```
+
+## Risk-manager update (December 2026)
+
+Built from the Dion Training *ISC2 CISSP Course Notes*, *CISSP Study Plan* and *Avoid These 6 CISSP Study Mistakes*. The theme is **think like a risk manager, not a tech**: pick the answer that reduces the most risk, follows policy and process, and leaves the decision with the accountable owner.
+
+- **49 new scenario questions** (6–7 per domain) on management approval before remediation, residual-risk acceptance, the control-cost rule, life safety first, reporting after containment, written authorization for testing and forensics, retention as liability, least-exposure design and DevOps separation of duties. Each one cites NIST, OWASP, RFC or ISC2 sources.
+- **25 new flashcards** with risk-manager decision rules.
+- **14 new croissant-coach tips** sourced to the Dion course notes, with page numbers.
+- **16 new Pocket Trainer questions** at the Manager and CISO tiers.
 
 ## ISTQB CTFL and Performance Testing micro-credential tracks
 

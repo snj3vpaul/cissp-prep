@@ -62,6 +62,10 @@ const rows: CRow[] = [
   ["Network topologies", "Bus, star (most common), ring, mesh (most redundant)."],
   ["CDN", "Content Delivery Network — distributes content globally; improves performance and absorbs DDoS."],
   ["Think like a manager — networks", "Segment by risk, inspect what crosses boundaries, encrypt in transit, and match controls to business requirements and contracts."],
+  /* 2026.12 risk-manager cards (Dion Training CISSP course notes) */
+  ["Least-risk network choice", "When asked which design to deploy, choose the one that meets the business need with the least exposure: private over public APIs, gateways over direct access, segmentation over flat networks."],
+  ["Host-based firewall baseline", "Network firewalls don't see host-to-host traffic on the same segment. Every endpoint that can run a host firewall should have one, set to deny by default."],
+  ["Remote access risk", "Remote access is an attack vector you can't fully control. Reduce it with least privilege, MFA, monitoring and time-bound access (ZTNA or app-specific VPN)."],
 ];
 
 export default buildCards(4, rows);

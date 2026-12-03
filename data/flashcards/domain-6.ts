@@ -62,6 +62,10 @@ const rows: CRow[] = [
   ["Compliance check vs security", "Compliance shows conformance to requirements; it doesn't guarantee security."],
   ["Test environment hygiene", "Don't use production data in testing without masking; isolate test from production."],
   ["Think like a manager — testing", "Authorization first, risk-based scope, independent assurance, and reports framed in business risk."],
+  /* 2026.12 risk-manager cards (Dion Training CISSP course notes) */
+  ["Never remediate without approval", "Findings are detected, validated (rule out false positives), then remediated only through change control with management approval, even when the fix is obvious."],
+  ["Scope creep in testing", "Anything outside the rules of engagement needs written approval before it is touched. Verbal approval isn't enough; document it."],
+  ["Test depth follows risk", "Coverage, frequency and assurance level are set by the criticality of the system and sensitivity of its data, not a fixed percentage."],
 ];
 
 export default buildCards(6, rows);

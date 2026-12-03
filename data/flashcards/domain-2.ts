@@ -62,6 +62,10 @@ const rows: CRow[] = [
   ["Archiving vs backup", "Archive = long-term retention of inactive data for compliance. Backup = copies for recovery of current data."],
   ["Asset classification reviews", "Classifications should be reviewed periodically and on events (e.g., public release lowers sensitivity)."],
   ["Think like a manager — assets", "Know what you have, assign owners, classify by value, and protect accordingly — data you don't keep can't be breached."],
+  /* 2026.12 risk-manager cards (Dion Training CISSP course notes) */
+  ["High-water mark", "When data of different classifications is co-mingled, protect the whole set at the highest classification present."],
+  ["Retention = liability", "Keep data only as long as needed (business, legal or regulatory). Anything kept longer adds breach and discovery liability without adding value."],
+  ["Outsourcing data ≠ outsourcing accountability", "Storing data off-site or with a provider does not transfer the data owner's responsibility to protect it. Contracts and assurance reports manage, not remove, that duty."],
 ];
 
 export default buildCards(2, rows);
